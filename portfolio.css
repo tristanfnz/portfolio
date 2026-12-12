@@ -71,3 +71,5 @@ section:not(.intro),footer{padding:42px 0}
 .links a:first-child{width:100%;font-size:21px}
 }
 @media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+@media(max-width:440px){nav{gap:3vw}nav .pill{font-size:11px;padding:8px}nav{font-size:12px}}
+video{display:block;width:100%;aspect-ratio:16/9;background:#080808}
