@@ -27,7 +27,7 @@
   .ticker span::after{content:"✦";color:var(--accent-2);font-size:0.55rem;}
   @keyframes ticker{from{transform:translateX(0);}to{transform:translateX(-50%);}}
 
-  /* FEATURED / CASSIA */
+  /* FEATURED PROJECT */
   .featured{padding:0 0 90px;}
   .cassia-card{
     display:grid;grid-template-columns:1fr 1fr;gap:0;
@@ -141,6 +141,12 @@
     .mini-stats .cell{border-right:none;border-bottom:1px solid var(--line);}
     .mini-stats .cell:last-child{border-bottom:none;}
   }
+  .oakley-card .cassia-preview{cursor:pointer}
+  .oakley-card .cassia-preview img{object-position:56% 50%}
+  .oakley-card .cassia-preview::after{pointer-events:none;background:linear-gradient(150deg,rgba(11,12,16,.28),transparent 54%)}
+  .oakley-metric{border-left:2px solid var(--accent-2);padding-left:12px;font-size:.9rem;color:var(--text-dim)}
+  .oakley-metric strong{color:var(--text)}
+  .oakley-metric span{font-size:.78rem}
 </style>
 </head>
 <body>
@@ -187,39 +193,34 @@
 
 <div class="container">
   <div class="stat-row reveal">
-    <div class="stat"><span class="num">3</span><span class="lbl">Case studies</span></div>
-    <div class="stat"><span class="num">1</span><span class="lbl">Live client project</span></div>
+    <div class="stat"><span class="num">4</span><span class="lbl">Case studies</span></div>
+    <div class="stat"><span class="num">2</span><span class="lbl">Client projects</span></div>
     <div class="stat"><span class="num">2025</span><span class="lbl">NZIE diploma grad</span></div>
     <div class="stat"><span class="num">7</span><span class="lbl">Tools & platforms</span></div>
   </div>
 </div>
 
-<!-- FEATURED — CASSIA -->
+<!-- FEATURED — OAKLEY AVE -->
 <section class="featured" id="work">
   <div class="container">
     <div class="sec-head reveal" style="text-align:left;max-width:none;margin-bottom:32px;">
       <span class="eyebrow">Featured Project</span>
     </div>
-    <div class="cassia-card reveal">
-      <div class="cassia-preview">
-        <img src="https://images.squarespace-cdn.com/content/v1/6a0811fd6016d76237fa5d41/446c0d2b-7b5f-47e5-95f0-02f51c3871f2/Cassia+%28High+Res%29-122.jpg" alt="Cassia Auckland dish">
-        <div class="cassia-badge">✦ Michelin Guide Selected Client</div>
-      </div>
+    <article class="cassia-card oakley-card reveal">
+      <a class="cassia-preview" href="work-oakley-ave.html" aria-label="View the Oakley Ave case study">
+        <img src="oakley-ave-0809.webp" alt="City Contractors crew preparing pipe-welding equipment beside an excavation" width="1600" height="1066" loading="lazy">
+        <span class="cassia-badge">Client Work · Auckland</span>
+      </a>
       <div class="cassia-info">
         <div class="project-type">
-          <span class="tag">Web Design</span>
-          <span class="tag">Branding</span>
-          <span class="tag">Copywriting</span>
+          <span class="tag">Photography</span><span class="tag">Short-Form Video</span><span class="tag">LinkedIn</span>
         </div>
-        <h3>Cassia Auckland — Full Website Redesign</h3>
-        <p>A complete redesign for Cassia Auckland, a modern Indian restaurant and Michelin Guide Selected establishment. Built a multi-page site with custom animations, a scroll-driven hero, and a design system centred around the limited pop-up residency at Ozone Coffee Roasters.</p>
-        <div class="michelin-note">
-          <span>✦</span>
-          <span><strong>Michelin Guide Selected</strong> — Inaugural Michelin Guide New Zealand 2026</span>
-        </div>
-        <a href="https://cassiaredesign.netlify.app" target="_blank" class="project-link">Preview Site</a>
+        <h3>City Contractors — Behind the Scenes on Oakley Ave</h3>
+        <p>I photographed and filmed a crew installing new drinking-water pipes, then turned the site visit into a LinkedIn photo post and a short video.</p>
+        <div class="oakley-metric"><strong>526 impressions · 20 likes</strong><br><span>Photo post, November 2026</span></div>
+        <a href="work-oakley-ave.html" class="project-link">View Case Study</a>
       </div>
-    </div>
+    </article>
   </div>
 </section>
 
@@ -235,12 +236,12 @@
     <div class="reel-item"><span class="placeholder-label">Make-A-Wish NZ</span></div>
     <div class="reel-item"><span class="placeholder-label">Barry's Bakery</span></div>
     <div class="reel-item"><span class="placeholder-label">Cassia — Full Redesign</span></div>
-    <div class="reel-item"><span class="placeholder-label">More Coming</span></div>
+    <div class="reel-item"><img src="oakley-ave-0809.webp" alt="" width="1600" height="1066" loading="lazy"><span class="reel-label">City Contractors · Oakley Ave</span></div>
     <div class="reel-item"><img src="https://images.squarespace-cdn.com/content/v1/6a0811fd6016d76237fa5d41/446c0d2b-7b5f-47e5-95f0-02f51c3871f2/Cassia+%28High+Res%29-122.jpg" alt="Cassia"><span class="reel-label">Cassia Auckland</span></div>
     <div class="reel-item"><span class="placeholder-label">Make-A-Wish NZ</span></div>
     <div class="reel-item"><span class="placeholder-label">Barry's Bakery</span></div>
     <div class="reel-item"><span class="placeholder-label">Cassia — Full Redesign</span></div>
-    <div class="reel-item"><span class="placeholder-label">More Coming</span></div>
+    <div class="reel-item"><img src="oakley-ave-0809.webp" alt="" width="1600" height="1066" loading="lazy"><span class="reel-label">City Contractors · Oakley Ave</span></div>
   </div>
 </section>
 
@@ -274,6 +275,13 @@
         </div>
         <div class="card-tags"><span class="tag">Analytics</span><span class="tag">Reporting</span><span class="tag">Strategy</span></div>
         <a href="work-barrys.html" class="project-link">View Case File</a>
+      </div>
+      <div class="feat reveal">
+        <div class="icon">03</div>
+        <h3>Cassia Auckland — Full Website Redesign</h3>
+        <p>A multi-page redesign for a Michelin Guide Selected restaurant, with custom animations, a scroll-driven hero, and a design system centred on the pop-up at Ozone Coffee Roasters.</p>
+        <div class="card-tags"><span class="tag">Web Design</span><span class="tag">Branding</span><span class="tag">Copywriting</span></div>
+        <a href="https://cassiaredesign.netlify.app" target="_blank" rel="noopener" class="project-link">Preview Site</a>
       </div>
     </div>
   </div>

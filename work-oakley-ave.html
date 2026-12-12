@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Oakley Ave Case Study | Tristan Franks</title>
+<link rel="stylesheet" href="case-study.css">
+<style>
+.oakley-hero{padding-bottom:20px}
+.oakley-hero .hero-shot{max-width:100%;margin-top:30px;cursor:default}
+.oakley-hero .hero-shot img{aspect-ratio:16/9;height:auto;object-fit:cover;object-position:50% 56%;transform:none}
+.oakley-section{padding:50px 0}
+.oakley-head{text-align:left;margin:0 0 26px;max-width:710px}
+.oakley-gallery{display:grid;grid-template-columns:minmax(0, 2fr) minmax(0, 3fr);gap:20px;align-items:start}
+.oakley-gallery figure{margin:0;min-width:0}
+.oakley-gallery a{display:block;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.oakley-gallery img{display:block;width:100%;height:auto}
+.oakley-gallery figcaption{color:var(--text-dim);font-size:.85rem;margin-top:10px}
+.oakley-results{grid-template-columns:repeat(2,minmax(0,1fr))}
+.oakley-number{display:block;font-family:'Space Grotesk',sans-serif;font-size:clamp(1.8rem,4vw,2.6rem);font-weight:700;line-height:1;color:var(--accent-2)}
+@media(max-width:600px){.oakley-hero{padding-top:80px}.oakley-section{padding:33px 0}.oakley-gallery{grid-template-columns:1fr;gap:24px}.oakley-hero .hero-shot img{aspect-ratio:4/3}}
+</style>
+</head>
+<body>
+
+<nav>
+  <a href="index.html" class="nav-logo">TF<span>.</span></a>
+  <ul>
+    <li><a href="index.html#work">Work</a></li>
+    <li><a href="index.html#about">About</a></li>
+    <li><a href="index.html#contact" class="nav-cta">Get in Touch</a></li>
+  </ul>
+  <button class="hamburger" id="hamburger" aria-label="Open menu"><span></span><span></span><span></span></button>
+</nav>
+
+<div class="mobile-nav" id="mobile-nav">
+  <a href="index.html#work">Work</a>
+  <a href="index.html#about">About</a>
+  <a href="index.html#contact" class="m-cta">Get in Touch</a>
+</div>
+
+<main id="main">
+<section class="hero oakley-hero">
+  <div class="container">
+    <a href="index.html#work" class="back-link">← Back to all work</a>
+    <div class="hero-tag"><span class="eyebrow">City Contractors Ltd · Auckland · November 2026</span></div>
+    <h1>Behind the scenes <span class="hl">on Oakley Ave</span></h1>
+    <p class="sub">One site visit, two LinkedIn posts: a three-photo series and a short video about the crew installing new drinking-water pipes.</p>
+    <div class="hero-shot">
+      <img src="oakley-ave-0809.webp" width="1600" height="1066" alt="Crew in hard hats preparing pipe-welding equipment beside the Oakley Ave excavation" fetchpriority="high">
+    </div>
+  </div>
+</section>
+<section class="sec oakley-section" aria-labelledby="photos">
+  <div class="container">
+    <div class="sec-head oakley-head">
+      <span class="eyebrow">On Site</span>
+      <h2 id="photos">The people and the pipework</h2>
+      <p>I used a close-up of the crew as the lead image, then showed the wider site and the pipe fittings below ground. The caption kept it simple: what the crew was doing and why.</p>
+    </div>
+    <div class="oakley-gallery">
+      <figure>
+        <a href="oakley-ave-0864.webp"><img src="oakley-ave-0864.webp" width="1066" height="1600" loading="lazy" alt="Two crew members working beside the excavation on Oakley Ave"></a>
+        <figcaption>The crew and the site setup</figcaption>
+      </figure>
+      <figure>
+        <a href="oakley-ave-0901.webp"><img src="oakley-ave-0901.webp" width="1600" height="1066" loading="lazy" alt="Overhead view of blue drinking-water pipe fittings in the excavation"></a>
+        <figcaption>A closer look at the fittings</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+<section class="sec oakley-section" aria-labelledby="role">
+  <div class="container">
+    <div class="sec-head oakley-head">
+      <span class="eyebrow">My Role</span>
+      <h2 id="role">From the site visit to the feed</h2>
+      <p>I photographed and filmed the work, selected the three images, wrote the caption and edited a separate short video showing how the pipe fittings were joined. I revised the video with client feedback and reviewed the LinkedIn performance after both posts went live.</p>
+    </div>
+  </div>
+</section>
+<section class="sec oakley-section" aria-labelledby="results">
+  <div class="container">
+    <div class="sec-head oakley-head">
+      <span class="eyebrow">LinkedIn Results</span>
+      <h2 id="results">The photo post led the first report</h2>
+      <p>It had the most impressions and likes among the four posts reviewed on 30 November. The separate site video logged 69 views and 17 likes.</p>
+    </div>
+    <div class="stat-row oakley-results">
+      <div class="stat"><span class="oakley-number">526</span><span class="lbl">Photo post impressions</span></div>
+      <div class="stat"><span class="oakley-number">20</span><span class="lbl">Photo post likes</span></div>
+    </div>
+    <p class="note">Four posts was a small sample, but it gave me a reason to keep testing behind-the-scenes photos alongside video.</p>
+  </div>
+</section>
+</main>
+<footer>
+  <span>© 2026 Tristan Franks</span>
+  <span>Auckland, New Zealand</span>
+</footer>
+
+<script src="site.js"></script>
+
+</body>
+</html>
